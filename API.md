@@ -43,7 +43,7 @@ These are the functions available on a DOTA Unit
 abilityHandle = unit:GetAbilityByIndex(index)
 ```
 Arguments:
-* int index
+* *int* index
 
 Changes from valve lib:
 * Returns our version of abilities
@@ -59,3 +59,14 @@ Arguments:
 
 Changes from valve lib:
 * Only returns correct result when ability is owned by allied unit, else `0`
+
+###CDOTABaseAbility.GetCooldown()
+```Lua
+cooldown = ability:GetCooldownTime(1)
+```
+
+Arguments:
+* *int* level
+
+Changes from valve lib:
+* N/A
