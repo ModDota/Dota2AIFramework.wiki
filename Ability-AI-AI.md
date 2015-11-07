@@ -1,4 +1,4 @@
-# Ability AI API
+# Ability AI Functions
 These functions can be found on any ability handle the AI receives.
 
 ## Table of contents
